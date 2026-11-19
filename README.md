@@ -24,7 +24,7 @@ description
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ![Stars](https://badgen.net/github/stars/repowise-dev/repowise?icon=github)
 - [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail) ![Stars](https://badgen.net/github/stars/roundcube/roundcubemail?icon=github)
 - [simulot/immich-go](https://github.com/simulot/immich-go) ![Stars](https://badgen.net/github/stars/simulot/immich-go?icon=github)
-- [sourcegit-scm/sourcegit](https://github.com/sourcegit-scm/sourcegit) ![Stars](https://badgen.net/github/stars/sourcegit-scm/sourcegit?icon=github)
+- [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit) ![Stars](https://badgen.net/github/stars/sourcegit-org/sourcegit?icon=github)
 - [aldinokemal/go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice) ![Stars](https://badgen.net/github/stars/aldinokemal/go-whatsapp-web-multidevice?icon=github)
 - [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop) ![Stars](https://badgen.net/github/stars/irbis-sh/zen-desktop?icon=github)
 - [nyakang/nyaterm](https://github.com/nyakang/nyaterm) ![Stars](https://badgen.net/github/stars/nyakang/nyaterm?icon=github)
