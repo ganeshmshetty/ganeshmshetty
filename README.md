@@ -1,15 +1,26 @@
-# hey, i'm ganesh
+# Hey, i'm Ganesh
 
-description
+I am a student at RVCE building some cool stuff.
 
-## my projects
+## My projects
 
 - **[openclip](https://github.com/ganeshmshetty/openclip)**: open-source mac text utility
   ![Stars](https://badgen.net/github/stars/ganeshmshetty/openclip?icon=github)
 - **[remotectrl](https://github.com/ganeshmshetty/RemCtrl)**: agentic remote browser automation
 - **[mirin](https://github.com/ganeshmshetty/mirin)**: screen mirroring app powered by scrcpy
 
-## contributions
+## Supporters
+
+<p>
+  <a href="https://github.com/meldiron" title="Matej Bačo (@Meldiron)"><img src="https://avatars.githubusercontent.com/u/19310830?v=4&s=80" width="40" height="40" alt="Matej Bačo" /></a>
+  <a href="https://buymeacoffee.com/Droppy" title="Jordy Spruit — Buy Me a Coffee"><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2026/01/hNDHLB6TOpuLRXG2.jpg@300w_0e.webp" width="40" height="40" alt="Jordy Spruit" /></a>
+  <a href="https://buymeacoffee.com/ganeshmshetty/t/7060855" title="Juan Carlos — Buy Me a Coffee"><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/default/v2/C9A46D/JC.png" width="40" height="40" alt="Juan Carlos" /></a>
+  <a href="https://buymeacoffee.com/ganeshmshetty" title="3 anonymous supporters on Buy Me a Coffee"><img src="./assets/anonymous-supporters.svg" width="40" height="40" alt="+3 anonymous supporters" /></a>
+</p>
+
+<p>Support my work on <a href="https://buymeacoffee.com/ganeshmshetty">Buy Me a Coffee</a> or <a href="https://github.com/sponsors/ganeshmshetty">GitHub Sponsors</a>.</p>
+
+## Contributions
 
 <!-- CONTRIB:START -->
 - [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) ![Stars](https://badgen.net/github/stars/jaywcjlove/awesome-mac?icon=github)
