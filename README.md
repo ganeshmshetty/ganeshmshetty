@@ -1,15 +1,15 @@
-# hey, i'm ganesh
+# Hey, i'm Ganesh
 
-description
+I am a student at RVCE building some cool stuff.
 
-## my projects
+## My projects
 
 - **[openclip](https://github.com/ganeshmshetty/openclip)**: open-source mac text utility
   ![Stars](https://badgen.net/github/stars/ganeshmshetty/openclip?icon=github)
 - **[remotectrl](https://github.com/ganeshmshetty/RemCtrl)**: agentic remote browser automation
 - **[mirin](https://github.com/ganeshmshetty/mirin)**: screen mirroring app powered by scrcpy
 
-## supporters
+## Supporters
 
 <p>
   <a href="https://github.com/meldiron" title="Matej Bačo (@Meldiron)"><img src="https://avatars.githubusercontent.com/u/19310830?v=4&s=80" width="40" height="40" alt="Matej Bačo" /></a>
@@ -18,9 +18,9 @@ description
   <a href="https://buymeacoffee.com/ganeshmshetty" title="3 anonymous supporters on Buy Me a Coffee"><img src="./assets/anonymous-supporters.svg" width="40" height="40" alt="+3 anonymous supporters" /></a>
 </p>
 
-<sub>+ 3 anonymous supporters · Support my work on <a href="https://buymeacoffee.com/ganeshmshetty">Buy Me a Coffee</a> or <a href="https://github.com/sponsors/ganeshmshetty">GitHub Sponsors</a>.</sub>
+<p>Support my work on <a href="https://buymeacoffee.com/ganeshmshetty">Buy Me a Coffee</a> or <a href="https://github.com/sponsors/ganeshmshetty">GitHub Sponsors</a>.</p>
 
-## contributions
+## Contributions
 
 <!-- CONTRIB:START -->
 - [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) ![Stars](https://badgen.net/github/stars/jaywcjlove/awesome-mac?icon=github)
