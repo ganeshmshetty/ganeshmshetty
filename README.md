@@ -12,15 +12,13 @@ description
 ## supporters
 
 <p>
-  <a href="https://www.infistar.cc/register?aff=CWD4X8S4&ref_source=link" title="Infistar — OpenClip Sponsor"><img src="https://assets.getopenclip.app/sponsor-infistar.png" width="40" height="40" alt="Infistar" /></a>
   <a href="https://github.com/meldiron" title="Matej Bačo (@Meldiron)"><img src="https://avatars.githubusercontent.com/u/19310830?v=4&s=80" width="40" height="40" alt="Matej Bačo" /></a>
+  <a href="https://buymeacoffee.com/Droppy" title="Jordy Spruit — Buy Me a Coffee"><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2026/01/hNDHLB6TOpuLRXG2.jpg@300w_0e.webp" width="40" height="40" alt="Jordy Spruit" /></a>
   <a href="https://buymeacoffee.com/ganeshmshetty/t/7060855" title="Juan Carlos — Buy Me a Coffee"><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/default/v2/C9A46D/JC.png" width="40" height="40" alt="Juan Carlos" /></a>
-  <a href="https://buymeacoffee.com/ganeshmshetty" title="Supporter — Buy Me a Coffee"><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/default/v2/B3DDD1/SO.png" width="40" height="40" alt="Supporter" /></a>
-  <a href="https://buymeacoffee.com/ganeshmshetty" title="Great app! thanks for building this"><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/default/v2/EFC16D/SO.png" width="40" height="40" alt="Supporter" /></a>
-  <a href="https://buymeacoffee.com/ganeshmshetty" title="Thank you for OpenClip."><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/default/v2/B6CDBD/SO.png" width="40" height="40" alt="Supporter" /></a>
+  <a href="https://buymeacoffee.com/ganeshmshetty" title="3 anonymous supporters on Buy Me a Coffee"><img src="./assets/anonymous-supporters.svg" width="40" height="40" alt="+3 anonymous supporters" /></a>
 </p>
 
-<sub>Support my work on <a href="https://buymeacoffee.com/ganeshmshetty">Buy Me a Coffee</a> or <a href="https://github.com/sponsors/ganeshmshetty">GitHub Sponsors</a>.</sub>
+<sub>+ 3 anonymous supporters · Support my work on <a href="https://buymeacoffee.com/ganeshmshetty">Buy Me a Coffee</a> or <a href="https://github.com/sponsors/ganeshmshetty">GitHub Sponsors</a>.</sub>
 
 ## contributions
 
