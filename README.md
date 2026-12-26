@@ -6,8 +6,6 @@ I am a student at RVCE building some cool stuff.
 
 - **[openclip](https://github.com/ganeshmshetty/openclip)**: open-source mac text utility
   ![Stars](https://badgen.net/github/stars/ganeshmshetty/openclip?icon=github)
-- **[remotectrl](https://github.com/ganeshmshetty/RemCtrl)**: agentic remote browser automation
-- **[mirin](https://github.com/ganeshmshetty/mirin)**: screen mirroring app powered by scrcpy
 
 ## Supporters
 
